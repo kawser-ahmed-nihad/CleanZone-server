@@ -63,7 +63,7 @@ async function run() {
             // console.log("User email:", email);
 
             const result = await IssueCollection.find({ email }).toArray();
-            console.log("Issues found:", result);
+            // console.log("Issues found:", result);
 
             res.send(result);
         });
